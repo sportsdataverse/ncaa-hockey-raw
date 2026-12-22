@@ -1,0 +1,24 @@
+# ncaa-hockey-raw
+
+Raw **stats.ncaa.org** page captures for NCAA Division I men's and women's ice hockey.
+
+**Status:** set up on 2026-12-21. There is no capture code or data here yet.
+
+## What will be here
+
+| Folder | Contents |
+|---|---|
+| `men/raw/{season}/` | Men's games, one compressed file per contest |
+| `women/raw/{season}/` | Women's games, one compressed file per contest |
+
+- Each file will hold the contest's saved pages: play-by-play, box score, individual stats, team stats and officials.
+- Coverage is planned from the 2015-16 season (2016), the first season with box scores on the site.
+- This repo stores pages only. Parsing belongs in [sportsdataverse-py](https://github.com/sportsdataverse/sportsdataverse-py).
+
+## License
+
+The data in this repository and its releases is licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE). You may share and adapt SportsDataverse's part of it for any purpose, including commercially, as long as you give credit. Suggested credit: "Data: SportsDataverse (sportsdataverse.org), CC BY 4.0."
+
+The license covers SportsDataverse's rights in the data: how it was collected, cleaned, joined and modeled. It doesn't grant rights a source holds itself, such as league or team names and logos or a provider's own terms, and it doesn't cover betting lines or odds that appear in the data.
+
+How this applies to private research, commercial use and upstream providers' terms: see [DATA-USE.md](https://github.com/sportsdataverse/sportsdataverse-data/blob/main/DATA-USE.md).
