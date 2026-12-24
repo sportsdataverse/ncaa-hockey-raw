@@ -2,17 +2,24 @@
 
 Raw **stats.ncaa.org** page captures for NCAA Division I men's and women's ice hockey.
 
-**Status:** set up on 2026-12-21. There is no capture code or data here yet.
+**Status:** no data yet. The capture is written and queued behind other NCAA sports.
 
 ## What will be here
 
 | Folder | Contents |
 |---|---|
 | `men/raw/{season}/` | Men's games, one compressed file per contest |
+| `men/pages/` | The scoreboard of every day, which is where the game list comes from |
 | `women/raw/{season}/` | Women's games, one compressed file per contest |
+| `women/pages/` | The scoreboard of every day, which is where the game list comes from |
 
-- Each file will hold the contest's saved pages: play-by-play, box score, individual stats, team stats and officials.
+- `{season}` is the ending year (2026 is 2025-26).
+- Each file will hold every tab the site has for the game, as HTML. A tab the site says it does not have is stored as an
+  empty string, and a canceled or postponed game has no file.
 - Coverage is planned from the 2015-16 season (2016), the first season with box scores on the site.
+- The capture is
+  [`sportsdataverse.scrape.ncaa.games`](https://github.com/sportsdataverse/sportsdataverse-py/blob/main/sportsdataverse/scrape/ncaa/games.py)
+  in sdv-py. Read a game with `sportsdataverse.scrape.ncaa.bundle.read_bundle`.
 - This repo stores pages only. Parsing belongs in [sportsdataverse-py](https://github.com/sportsdataverse/sportsdataverse-py).
 
 ## License
